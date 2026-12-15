@@ -10,18 +10,18 @@ La part de Christian : le socle technique, la boutique (catégories, liste, fich
 
 ## Règles de travail (valables pour tout le TD)
 
-- [ ] Configurer `git config user.name` et `git config user.email` avec mon compte avant le 1er commit (identiques à la section 1 du journal)
-- [ ] Messages de commit au format `[etape-N] description courte`
-- [ ] Remplir le journal **pendant** le travail : section 3 après chaque séance, section 4 à chaque prompt IA (copié tel quel), section 5 à chaque erreur
-- [ ] `git pull` avant de modifier le journal, et commiter le journal seul (`[etape-N] journal : ...`) pour éviter les conflits
-- [ ] Ne pas modifier `public/index.php` (c'est Christian) : mes routes vont dans `app/routes_admin_produits.php`, ma fonction de rendu dans `app/helpers_admin.php`
-- [ ] Ne pas modifier le schéma ni `shop.db` sans prévenir Christian ; `shop.db` est binaire, en cas de conflit le régénérer avec `sqlite3 data/shop.db < sql/schema.sql`
+- [X] Configurer `git config user.name` et `git config user.email` avec mon compte avant le 1er commit (identiques à la section 1 du journal)
+- [X] Messages de commit au format `[etape-N] description courte`
+- [X] Remplir le journal **pendant** le travail : section 3 après chaque séance, section 4 à chaque prompt IA (copié tel quel), section 5 à chaque erreur
+- [X] `git pull` avant de modifier le journal, et commiter le journal seul (`[etape-N] journal : ...`) pour éviter les conflits
+- [X] Ne pas modifier `public/index.php` (c'est Christian) : mes routes vont dans `app/routes_admin_produits.php`, ma fonction de rendu dans `app/helpers_admin.php`
+- [X] Ne pas modifier le schéma ni `shop.db` sans prévenir Christian ; `shop.db` est binaire, en cas de conflit le régénérer avec `sqlite3 data/shop.db < sql/schema.sql`
 
 ---
 
 ## Étape 0 — Appui au socle (Christian fait l'installation et le layout de la boutique)
 
-- [ ] (K) Cloner le dépôt créé par Christian, vérifier le `.gitignore` (`vendor/`, `public/uploads/*`, `!public/uploads/.gitkeep`)
+- [X] (K) Cloner le dépôt créé par Christian, vérifier le `.gitignore` (`vendor/`, `public/uploads/*`, `!public/uploads/.gitkeep`)
 - [ ] (K) `composer install`, lancer `php -S localhost:8000 -t public` et vérifier que l'accueil s'affiche
 - [ ] (K) Vérifier que `public/uploads/` existe avec son `.gitkeep`
 - [ ] (K) Créer `app/views/admin/layout.php` : squelette Bootstrap simple avec navbar (Produits, Catégories), CSS `/assets/css/bootstrap.min.css`

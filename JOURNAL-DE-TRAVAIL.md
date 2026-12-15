@@ -22,7 +22,7 @@
 | N° | Nom | Prénom | Numéro d'étudiant | E-mail | Identifiant Git (pseudo et e-mail des commits) |
 |---|---|---|---|---|---|
 | 1 | MAMISOA | Christian Franck | ETU004763 | mamisoachristianfranck@gmail.com | Christian4763 |
-| 2 |  | | | | |
+| 2 | RAJERY |Karl Michaël Théodore| ETU004720 |rajerykarlmichaeltheodore557@gmail.com |Karl Rajery |
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
@@ -52,7 +52,7 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
 | *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
-| | | | | | | | | |
+|15/12/2026 | 15:10 | 15:43 | Christian MAMISOA | 0 | Mise en place de `FlightPHP` | `app/*` , `public/*` , `vendor/*` , `composer.json` , `composer.lock` , `JOURNAL-DE-TRAVAIL.md` , `TODO-Christian.md` , `TODO-Karl.md`|`7ee941b` | OK |
 | | | | | | | | | |
 | | | | | | | | | |
 
