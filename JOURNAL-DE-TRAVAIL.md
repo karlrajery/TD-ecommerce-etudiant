@@ -52,7 +52,8 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
 | *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
-|15/12/2026 | 15:10 | 15:43 | Christian MAMISOA | 0 | Mise en place de `FlightPHP` | `app/*` , `public/*` , `vendor/*` , `composer.json` , `composer.lock` , `JOURNAL-DE-TRAVAIL.md` , `TODO-Christian.md` , `TODO-Karl.md`|`7ee941b` | OK |
+|15/12/2026 | 15:10 | 15:43 | Christian MAMISOA | 8 | Mise en place de `FlightPHP` | `app/*` , `public/*` , `vendor/*` , `composer.json` , `composer.lock` , `JOURNAL-DE-TRAVAIL.md` , `TODO-Christian.md` , `TODO-Karl.md`|`7ee941b` | OK |
+|15/12/2026 | 15:50 | 16:25 | Karl RAJERY | 7 | Mise en place de `FlightPHP` | `app/*` , `public/*`, `JOURNAL-DE-TRAVAIL.md` , `TODO-Christian.md` , `TODO-Karl.md`|`5435538` | OK |
 | | | | | | | | | |
 | | | | | | | | | |
 
