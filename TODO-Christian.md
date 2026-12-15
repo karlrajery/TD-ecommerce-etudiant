@@ -28,10 +28,8 @@ La part de Karl : le backoffice des produits, les photos multiples et les valida
 - [x] (C) Dans `public/index.php`, faire les `require` de `app/helpers.php`, `app/helpers_admin.php`, `app/routes_admin_produits.php`, `app/routes_admin_categories.php`
 - [x] (C) Créer ces 3 fichiers vides (`<?php` seulement) pour que Karl et moi ne touchions jamais au même fichier : `app/helpers_admin.php` et `app/routes_admin_produits.php` seront remplis par Karl, `app/routes_admin_categories.php` par moi
 - [x] (C) Copier `assets/` du template dans `public/assets/`
-- [ ] (C) Créer `layout.php`, `partials/header.php`, `partials/footer.php` à partir de `index.html`
-- [ ] (C) Créer `home.php` (bannière, sections)
 - [ ] (C) Écrire la fonction `page($vue, $donnees, $titre)` dans `app/helpers.php`
-- [ ] (C) Corriger tous les chemins CSS, JS, images : ils doivent commencer par `/assets/...`
+- [x] (C) Corriger tous les chemins CSS, JS, images : ils doivent commencer par `/assets/...`
 - [ ] (C) Remplacer les liens `index.html`, `products.html`, `single-product.html` par `/` ou `#` pour l'instant
 - [ ] (C+K) Vérifier que `http://localhost:8000/` s'affiche avec le style complet, puis commit sur `main`
 - [ ] (C) Journal : section 3 (entrée de séance), section 5 si piège sur les chemins

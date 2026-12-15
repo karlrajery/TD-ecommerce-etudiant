@@ -22,9 +22,11 @@ La part de Christian : le socle technique, la boutique (catégories, liste, fich
 ## Étape 0 — Appui au socle (Christian fait l'installation et le layout de la boutique)
 
 - [X] (K) Cloner le dépôt créé par Christian, vérifier le `.gitignore` (`vendor/`, `public/uploads/*`, `!public/uploads/.gitkeep`)
-- [ ] (K) `composer install`, lancer `php -S localhost:8000 -t public` et vérifier que l'accueil s'affiche
-- [ ] (K) Vérifier que `public/uploads/` existe avec son `.gitkeep`
-- [ ] (K) Créer `app/views/admin/layout.php` : squelette Bootstrap simple avec navbar (Produits, Catégories), CSS `/assets/css/bootstrap.min.css`
+- [X] (K) `composer install`, lancer `php -S localhost:8000 -t public` et vérifier que l'accueil s'affiche
+- [X] (K) Vérifier que `public/uploads/` existe avec son `.gitkeep`
+- [X] (K) Créer `app/views/admin/layout.php` : squelette Bootstrap simple avec navbar (Produits, Catégories), CSS `/assets/css/bootstrap.min.css`
+- [X] (K) Créer `layout.php`, `partials/header.php`, `partials/footer.php` à partir de `index.html`
+- [X] (K) Créer `home.php` (bannière, sections)
 - [ ] (K) Écrire dans `app/helpers_admin.php` la fonction `page_admin($vue, $donnees, $titre)` : même principe que `page()` mais avec `admin/layout`
 - [ ] (K) Livrer `page_admin()` rapidement : Christian en a besoin pour le CRUD des catégories
 - [ ] (K) Commit `[etape-0] ...`, fusion dans `main`
