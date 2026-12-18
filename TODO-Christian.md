@@ -48,10 +48,10 @@ La part de Karl : le backoffice des produits, les photos multiples et les valida
 
 ## Étape 2 — Table `produit`, liste des produits d'une catégorie
 
-- [ ] (C) Ajouter dans `sql/schema.sql` la table `produit` (id, nom, prix, description, note, photo, categorie_id)
-- [ ] (C) Ajouter la table `photo_produit` (id, produit_id, fichier) telle que validée avec Karl, pour qu'il n'ait pas à modifier le schéma
-- [ ] (C) Insérer au moins 3 produits par catégorie (images du template : men-01.jpg, etc.)
-- [ ] (C) Régénérer `shop.db`, commit, prévenir Karl (il en a besoin pour l'étape 4)
+- [X] (C) Ajouter dans `sql/schema.sql` la table `produit` (id, nom, prix, description, note, photo, categorie_id)
+- [X] (C) Ajouter la table `photo_produit` (id, produit_id, fichier) telle que validée avec Karl, pour qu'il n'ait pas à modifier le schéma
+- [X] (C) Insérer au moins 3 produits par catégorie (images du template : men-01.jpg, etc.)
+- [X] (C) Régénérer `shop.db`, commit, prévenir Karl (il en a besoin pour l'étape 4)
 - [ ] (C) `app/models/produit.php` : `produits_par_categorie($idCategorie)` avec requête préparée
 - [ ] (C) Route `/categorie/@id:[0-9]+`
 - [ ] (C) Vue `produits.php` : photo, nom, étoiles, prix (bloc `.item` du template)
