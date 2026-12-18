@@ -12,10 +12,10 @@
 |---|---|
 | Promotion / groupe | P19 / B |
 | Date du TD | 15-12.2026 |
-| Dépôt Git (URL) | https://... |
+| Dépôt Git (URL) | https://github.com/karlrajery/TD-ecommerce-etudiant |
 | Branche rendue | `main` |
 | Dernier commit rendu (hash) | |
-| Lien vers le dépôt public ou accès donné à l'enseignant | |
+| Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/karlrajery/TD-ecommerce-etudiant|
 
 ### Membres du groupe
 
