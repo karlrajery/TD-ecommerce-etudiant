@@ -34,15 +34,15 @@ La part de Christian : le socle technique, la boutique (catégories, liste, fich
 
 ## Étape 1 — Schéma de la base (appui)
 
-- [ ] (C+K) Valider ensemble le schéma des 3 tables : `categorie`, `produit`, `photo_produit` (id, produit_id, fichier)
-- [ ] (K) Relire le `sql/schema.sql` de Christian et vérifier les clés étrangères, surtout `photo_produit.produit_id`
-- [ ] (K) Journal : section 3
+- [X] (C+K) Valider ensemble le schéma des 3 tables : `categorie`, `produit`, `photo_produit` (id, produit_id, fichier)
+- [X] (K) Relire le `sql/schema.sql` de Christian et vérifier les clés étrangères, surtout `photo_produit.produit_id`
+- [X] (K) Journal : section 3
 
 ## Étape 2 — Données de test (appui)
 
-- [ ] (K) Une fois `shop.db` fourni par Christian, vérifier avec `sqlite3 data/shop.db "SELECT * FROM produit;"`
-- [ ] (K) Proposer à Christian quelques lignes de test pour `photo_produit` (plusieurs photos par produit) à inclure dans `schema.sql`
-- [ ] (K) Journal : section 3
+- [X] (K) Une fois `shop.db` fourni par Christian, vérifier avec `sqlite3 data/shop.db "SELECT * FROM produit;"`
+- [X] (K) Proposer à Christian quelques lignes de test pour `photo_produit` (plusieurs photos par produit) à inclure dans `schema.sql`
+- [X] (K) Journal : section 3
 
 ## Étape 4 — Backoffice : ajout et liste
 

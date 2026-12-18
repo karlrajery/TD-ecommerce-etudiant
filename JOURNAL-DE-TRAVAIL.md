@@ -53,12 +53,12 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 |---|---|---|---|---|---|---|---|---|
 | *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
 |15/12/2026 | 15:10 | 15:43 | Christian MAMISOA | 0 | Mise en place de `FlightPHP` | `app/*` , `public/*` , `vendor/*` , `composer.json` , `composer.lock` , `JOURNAL-DE-TRAVAIL.md` , `TODO-Christian.md` , `TODO-Karl.md`|`7ee941b` | OK |
-|15/12/2026 | 15:50 | 16:25 | Karl RAJERY | 7 | Mise en place de `FlightPHP` | `app/*` , `public/*`, `JOURNAL-DE-TRAVAIL.md` , `TODO-Christian.md` , `TODO-Karl.md`|`5435538` | OK |
-|18/12/2026 | 08:45 | 08:50 | Karl RAJERY | 7 | Mise en place de `FlightPHP` | `app/views/admin/layout.php`, `JOURNAL-DE-TRAVAIL.md` , `TODO-Karl.md`|`2e37f67` | OK |
+|15/12/2026 | 15:50 | 16:25 | Karl RAJERY | 0 | Mise en place de `FlightPHP` | `app/*` , `public/*`, `JOURNAL-DE-TRAVAIL.md` , `TODO-Christian.md` , `TODO-Karl.md`|`5435538` | OK |
+|18/12/2026 | 08:45 | 08:50 | Karl RAJERY | 0 | Mise en place de `FlightPHP` | `app/views/admin/layout.php`, `JOURNAL-DE-TRAVAIL.md` , `TODO-Karl.md`|`2e37f67` | OK |
 |18/12/2026 | 09:00 | 09:10 | Christian MAMISOA & Karl RAJERY | 1 | Planification du schema de la base | `JOURNAL-DE-TRAVAIL`, `TODO-Christian.md` |  | OK |
-|18/12/2026 | 09:10 | 09:15 | Christian MAMISOA | 1 | Ecriture du schema | `schema.sql`, `shop.db` | | OK |
-|18/12/2026 | 09:35 | 09:42 | Christian MAMISOA | 1 | Ajout de la base au web | `helper.php`, `categories.php`, `index.php` | | OK |
-
+|18/12/2026 | 09:10 | 09:15 | Christian MAMISOA | 1 | Ecriture du schema | `schema.sql`, `shop.db` | `8a4f5df`| OK |
+|18/12/2026 | 09:35 | 09:42 | Christian MAMISOA | 1 | Ajout de la base au web | `helper.php`, `categories.php`, `index.php` | `8a4f5df` | OK |
+|18/12/2026 | 10:35 | 11:21 | Karl | 1 | Ajout de la base au web | `JOURNAL-DE-TRAVAIL.md` , `TODO-Karl.md` | | OK |
 ---
 
 ## 4. Journal des prompts (usage d'une IA)
