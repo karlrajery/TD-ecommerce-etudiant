@@ -27,10 +27,10 @@ La part de Christian : le socle technique, la boutique (catégories, liste, fich
 - [X] (K) Créer `app/views/admin/layout.php` : squelette Bootstrap simple avec navbar (Produits, Catégories), CSS `/assets/css/bootstrap.min.css`
 - [X] (K) Créer `layout.php`, `partials/header.php`, `partials/footer.php` à partir de `index.html`
 - [X] (K) Créer `home.php` (bannière, sections)
-- [ ] (K) Écrire dans `app/helpers_admin.php` la fonction `page_admin($vue, $donnees, $titre)` : même principe que `page()` mais avec `admin/layout`
-- [ ] (K) Livrer `page_admin()` rapidement : Christian en a besoin pour le CRUD des catégories
-- [ ] (K) Commit `[etape-0] ...`, fusion dans `main`
-- [ ] (K) Journal : section 3 (entrée de séance), section 5 si problème
+- [X] (K) Écrire dans `app/helpers_admin.php` la fonction `page_admin($vue, $donnees, $titre)` : même principe que `page()` mais avec `admin/layout`
+- [X] (K) Livrer `page_admin()` rapidement : Christian en a besoin pour le CRUD des catégories
+- [X] (K) Commit `[etape-0] ...`, fusion dans `main`
+- [X] (K) Journal : section 3 (entrée de séance), section 5 si problème
 
 ## Étape 1 — Schéma de la base (appui)
 

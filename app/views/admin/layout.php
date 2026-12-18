@@ -26,7 +26,7 @@
 
 TemplateMo 571 Hexashop
 
-https://templatemo.com/tm-571-hexashop
+https://templatemo.com/tm-571-hexashopcel
 
 -->
     </head>
