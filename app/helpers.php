@@ -2,7 +2,7 @@
 function page($vue, $donnees = [], $titre = 'Hexashop')
 {
     // La liste des catégories sera branchée à la partie 3
-    $categories = [];
+    $categories = liste_categories();
 
     Flight::render('partials/header', ['categories' => $categories], 'header');
     Flight::render('partials/footer', [], 'footer');
