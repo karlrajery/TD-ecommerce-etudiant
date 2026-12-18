@@ -1,5 +1,6 @@
 <?php
 require __DIR__ . '/../vendor/autoload.php';
+require __DIR__ . '/../app/models/categories.php';
 require __DIR__ . '/../app/helpers.php';
 require __DIR__ . '/../app/helpers_admin.php';
 require __DIR__ . '/../app/routes_admin_produits.php';
@@ -15,5 +16,6 @@ Flight::register('db', 'PDO', ['sqlite:' . __DIR__ . '/../data/shop.db'], functi
 Flight::route('/', function () {
     page('home', [], 'Accueil');
 });
+    
 
 Flight::start();

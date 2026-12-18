@@ -52,11 +52,12 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
 | *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
-|15/12/2026 | 15:10 | 15:43 | Christian MAMISOA | 8 | Mise en place de `FlightPHP` | `app/*` , `public/*` , `vendor/*` , `composer.json` , `composer.lock` , `JOURNAL-DE-TRAVAIL.md` , `TODO-Christian.md` , `TODO-Karl.md`|`7ee941b` | OK |
+|15/12/2026 | 15:10 | 15:43 | Christian MAMISOA | 0 | Mise en place de `FlightPHP` | `app/*` , `public/*` , `vendor/*` , `composer.json` , `composer.lock` , `JOURNAL-DE-TRAVAIL.md` , `TODO-Christian.md` , `TODO-Karl.md`|`7ee941b` | OK |
 |15/12/2026 | 15:50 | 16:25 | Karl RAJERY | 7 | Mise en place de `FlightPHP` | `app/*` , `public/*`, `JOURNAL-DE-TRAVAIL.md` , `TODO-Christian.md` , `TODO-Karl.md`|`5435538` | OK |
-|15/12/2026 | 08:45 | 08:50 | Karl RAJERY | 7 | Mise en place de `FlightPHP` | `app/views/admin/layout.php`, `JOURNAL-DE-TRAVAIL.md` , `TODO-Karl.md`|`2e37f67` | OK |
-| | | | | | | | | |
-| | | | | | | | | |
+|18/12/2026 | 08:45 | 08:50 | Karl RAJERY | 7 | Mise en place de `FlightPHP` | `app/views/admin/layout.php`, `JOURNAL-DE-TRAVAIL.md` , `TODO-Karl.md`|`2e37f67` | OK |
+|18/12/2026 | 09:00 | 09:10 | Christian MAMISOA & Karl RAJERY | 1 | Planification du schema de la base | `JOURNAL-DE-TRAVAIL`, `TODO-Christian.md` |  | OK |
+|18/12/2026 | 09:10 | 09:15 | Christian MAMISOA | 1 | Ecriture du schema | `schema.sql`, `shop.db` | | OK |
+|18/12/2026 | 09:35 | 09:42 | Christian MAMISOA | 1 | Ajout de la base au web | `helper.php`, `categories.php`, `index.php` | | OK |
 
 ---
 
@@ -94,14 +95,39 @@ voici le journal de travail, adapte notre todo et separe le en 2, ma partie et c
     <u>Commit</u>: initialisatiojn & installation & structure
 - **Explication personnelle :**
 
+### Prompt n° 2
+
+- **Date et heure :** 18/12/2026 (09:12)
+- **Auteur :** Christian
+- **Outil et modèle :** Claude Sonnet 5.5
+- **Étape concernée :** 1
+- **Objectif visé :** Obtenir le schéma de la base SQLite (sql/schema.sql) avec des données de test, et le fichier data/shop.db généré à partir de ce schéma
+
+**Prompt envoyé :**
+
+```text
+    passons a l'ecriture de schema.sql selon le plan que je t'ai donne
+```
+
+**Réponse de l'IA (résumé) :**
+
+> Claude a écrit sql/schema.sql avec trois tables : categorie, produit (prix > 0, note de 1 à 5, clé étrangère vers categorie) et photo_produit (clé étrangère vers produit, suppression en cascade). Le script contient des DROP TABLE IF EXISTS, deux index et des données de test : 3 catégories et 9 produits repris du template. Claude a aussi généré data/shop.db et testé les contraintes. Il a signalé que PRAGMA foreign_keys = ON n'est pas activé dans la connexion PDO de public/index.php.
+
+**Utilisation de la réponse :**
+
+- **Modifications faites par l'étudiant et raison :**
+- **Vérification :** 
+- **Fichier(s) et commit concernés :** `sql/schema.sql`, `data/shop.db`
+- **Explication personnelle :** 
+
 *(ajouter autant de blocs que nécessaire)*
 
 ### Récapitulatif des prompts
 
-| N° | Auteur | Étape | Utilisation (telle quelle, modifiée, rejetée) | Commit |
+| N° | Auteur | Étape | Utilisation (tell quelle, modifiée, rejetée) | Commit |
 |---|---|---|---|---|
-| 1 | Christian | 0 à 7 (planification) | | |
-
+| 1 | Christian | 0 à 7 (planification) | telle quelle | |
+| 2 | Christian | 1 et 2 | telle quelle | |
 ---
 
 ## 5. Difficultés rencontrées

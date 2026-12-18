@@ -28,23 +28,23 @@ La part de Karl : le backoffice des produits, les photos multiples et les valida
 - [x] (C) Dans `public/index.php`, faire les `require` de `app/helpers.php`, `app/helpers_admin.php`, `app/routes_admin_produits.php`, `app/routes_admin_categories.php`
 - [x] (C) Créer ces 3 fichiers vides (`<?php` seulement) pour que Karl et moi ne touchions jamais au même fichier : `app/helpers_admin.php` et `app/routes_admin_produits.php` seront remplis par Karl, `app/routes_admin_categories.php` par moi
 - [x] (C) Copier `assets/` du template dans `public/assets/`
-- [ ] (C) Écrire la fonction `page($vue, $donnees, $titre)` dans `app/helpers.php`
+- [x] (C) Écrire la fonction `page($vue, $donnees, $titre)` dans `app/helpers.php`
 - [x] (C) Corriger tous les chemins CSS, JS, images : ils doivent commencer par `/assets/...`
-- [ ] (C) Remplacer les liens `index.html`, `products.html`, `single-product.html` par `/` ou `#` pour l'instant
-- [ ] (C+K) Vérifier que `http://localhost:8000/` s'affiche avec le style complet, puis commit sur `main`
-- [ ] (C) Journal : section 3 (entrée de séance), section 5 si piège sur les chemins
+- [x] (C) Remplacer les liens `index.html`, `products.html`, `single-product.html` par `/` ou `#` pour l'instant
+- [x] (C+K) Vérifier que `http://localhost:8000/` s'affiche avec le style complet, puis commit sur `main`
+- [x] (C) Journal : section 3 (entrée de séance), section 5 si piège sur les chemins
 
 ## Étape 1 — Table `categorie`, menu issu de la base
 
-- [ ] (C+K) Valider ensemble le schéma complet des 3 tables (`categorie`, `produit`, `photo_produit`) avant de se séparer
-- [ ] (C) Écrire `sql/schema.sql` : `categorie` (id, nom) + insertion Men's, Women's, Kid's
-- [ ] (C) Générer `data/shop.db` avec `sqlite3 data/shop.db < sql/schema.sql`
-- [ ] (C) `app/models/categorie.php` : fonction `liste_categories()`
-- [ ] (C) Appeler `liste_categories()` dans `page()` pour que le header reçoive toujours `$categories`
-- [ ] (C) `partials/header.php` : boucle `foreach`, liens vers `/categorie/@id`
-- [ ] (C) Test : ajouter une 4e catégorie directement dans la base, elle apparaît dans le menu sans toucher au code (puis la supprimer)
-- [ ] (C) Commit `[etape-1] ...`, fusion dans `main`, prévenir Karl
-- [ ] (C) Journal : section 3 + section 4 pour chaque prompt
+- [x] (C+K) Valider ensemble le schéma complet des 3 tables (`categorie`, `produit`, `photo_produit`) avant de se séparer
+- [x] (C) Écrire `sql/schema.sql` : `categorie` (id, nom) + insertion Men's, Women's, Kid's
+- [x] (C) Générer `data/shop.db` avec `sqlite3 data/shop.db < sql/schema.sql`
+- [x] (C) `app/models/categorie.php` : fonction `liste_categories()`
+- [x] (C) Appeler `liste_categories()` dans `page()` pour que le header reçoive toujours `$categories`
+- [x] (C) `partials/header.php` : boucle `foreach`, liens vers `/categorie/@id`
+- [x] (C) Test : ajouter une 4e catégorie directement dans la base, elle apparaît dans le menu sans toucher au code (puis la supprimer)
+- [x] (C) Commit `[etape-1] ...`, fusion dans `main`, prévenir Karl
+- [x] (C) Journal : section 3 + section 4 pour chaque prompt
 
 ## Étape 2 — Table `produit`, liste des produits d'une catégorie
 

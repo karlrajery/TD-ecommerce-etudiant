@@ -30,6 +30,8 @@ https://templatemo.com/tm-571-hexashop
 
 -->
     </head>
+
+  <body>
     
     
     <!-- ***** Preloader Start ***** -->
@@ -91,3 +93,4 @@ https://templatemo.com/tm-571-hexashop
     </script>
 
   </body>
+</html>
